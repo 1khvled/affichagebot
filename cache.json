@@ -133,7 +133,18 @@
    "Unité: Santé Mentale": []
   },
   "6ème Année": {
-   "Dermatologie": [],
+   "Dermatologie": [
+    {
+     "kind": "Notes",
+     "text": "Notes G05-G06",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/notes_dermatologieg05-g06.pdf?m=1796033454"
+    },
+    {
+     "kind": "CT",
+     "text": "CT+Ct ECOS g05-g06",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_dermato_g05-g06_0.pdf?m=1796033491"
+    }
+   ],
    "Epidémiologie": [],
    "Maladies Systémiques": [],
    "Médecine légale": [
@@ -361,5 +372,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-11-24T14:26:18Z"
+ "scraped_at": "2026-11-30T10:12:18Z"
 }

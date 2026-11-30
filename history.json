@@ -183,6 +183,22 @@
    "year": "5ème Année",
    "module": "Gynécologie - Obstétrique",
    "first_seen": "2026-11-24"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/notes_dermatologieg05-g06.pdf?m=1796033454",
+   "text": "Notes G05-G06",
+   "kind": "Notes",
+   "year": "6ème Année",
+   "module": "Dermatologie",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_dermato_g05-g06_0.pdf?m=1796033491",
+   "text": "CT+Ct ECOS g05-g06",
+   "kind": "CT",
+   "year": "6ème Année",
+   "module": "Dermatologie",
+   "first_seen": "2026-11-30"
   }
  ]
 }
