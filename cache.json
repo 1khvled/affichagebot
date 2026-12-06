@@ -289,6 +289,12 @@
   },
   {
    "kind": "Mérite",
+   "text": "Liste par ordre de mérite G01 et G02",
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/repartition_terrain_de_stage_g01_e_g02_0.pdf?m=1796567808",
+   "year": "4ème Année"
+  },
+  {
+   "kind": "Mérite",
    "text": "Liste par ordre de mérite G05 et G06",
    "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/quatrieme_annee_par_ordre_de_merite.pdf?m=1789998632",
    "year": "4ème Année"
@@ -384,5 +390,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-06T10:12:12Z"
+ "scraped_at": "2026-12-06T14:37:15Z"
 }
