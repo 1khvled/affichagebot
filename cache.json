@@ -343,6 +343,18 @@
   },
   {
    "kind": "Salles",
+   "text": "* Répartition troisième année médecine T-UEI1 ( LISTE1)",
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/liste1_5.pdf?m=1796551842",
+   "year": "3ème Année"
+  },
+  {
+   "kind": "Salles",
+   "text": "* Répartition troisième année médecine T-UEI1 ( LISTE2)",
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/liste2_1.pdf?m=1796551874",
+   "year": "3ème Année"
+  },
+  {
+   "kind": "Salles",
    "text": "Répartition des salles cycle clinique du 02.11.2026",
    "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/repartition_des_salles_cycle_clinique_du_02.11.2026.pdf?m=1793273329",
    "year": "4ème Année"
@@ -372,5 +384,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-11-30T10:12:18Z"
+ "scraped_at": "2026-12-06T10:12:12Z"
 }
