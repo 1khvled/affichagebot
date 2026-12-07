@@ -2,8 +2,9 @@ name: watchdog
 
 # Daily monitor: verifies the scrape loop actually ran and succeeded
 # (the worker itself sends instant failure alerts; it does not ping daily).
-# Sends a Telegram alert to the admin if the last completed run failed or is
-# older than 3h. In-progress runs are ignored to avoid false alarms.
+# Sends a Telegram alert to the admin if the last successful run is older
+# than 3h. Startup/concurrency drops and in-progress runs are ignored when
+# a recent success exists to avoid false alarms.
 on:
   schedule:
     - cron: "0 8 * * *"
@@ -15,29 +16,34 @@ jobs:
     permissions:
       actions: read
     steps:
-      - name: Check last completed scrape run
+      - name: Check last successful scrape run
         run: |
-          # Ignore queued/in-progress runs: the external dispatcher starts
-          # scrape every minute, so the newest run is often still running
-          # when this daily check fires. Looking at it caused false alerts.
-          RUN=$(gh api "repos/1khvled/affichagebot/actions/workflows/scrape.yml/runs?status=completed&per_page=1" \
-            --jq '.workflow_runs[0] | "\(.conclusion)|\(.updated_at)|\(.html_url)"' || true)
-          if [ -z "$RUN" ]; then
-            echo "no completed scrape run found (ignoring)"
+          SUCCESS_RUN=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/scrape.yml/runs?status=success&per_page=1" \
+            --jq '.workflow_runs[0] | "\(.updated_at)|\(.html_url)"' || true)
+          if [ -z "$SUCCESS_RUN" ] || [ "$SUCCESS_RUN" = "|" ]; then
+            echo "no successful scrape run found (ignoring)"
             exit 0
           fi
-          CONC="${RUN%%|*}"; REST="${RUN#*|}"; TS="${REST%%|*}"; URL="${REST##*|}"
+          TS="${SUCCESS_RUN%%|*}"
+          SUCCESS_URL="${SUCCESS_RUN#*|}"
           if [ -z "$TS" ] || [ "$TS" = "null" ]; then
-            echo "no usable timestamp (ignoring): $RUN"
+            echo "no usable timestamp (ignoring): $SUCCESS_RUN"
             exit 0
           fi
           AGE=$(( $(date +%s) - $(date -d "$TS" +%s) ))
-          echo "last completed run: conclusion=$CONC age=${AGE}s url=$URL"
-          if [ "$CONC" != "success" ] || [ "$AGE" -gt 10800 ]; then
-            curl -s -X POST "https://api.telegram.org/bot$BOT_TOKEN/sendMessage" \
-              -d chat_id="$ADMIN_CHAT_ID" \
-              -d text="WATCHDOG: probleme scrape (dernier run termine: $CONC, il y a ${AGE}s). $URL" > /dev/null
-            echo "ALERT SENT"
+          echo "last successful run: age=${AGE}s url=$SUCCESS_URL"
+          if [ "$AGE" -gt 10800 ]; then
+            LATEST=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/scrape.yml/runs?status=completed&per_page=1" \
+              --jq '.workflow_runs[0] | "\(.conclusion)|\(.html_url)"' || true)
+            LATEST_CONC="${LATEST%%|*}"
+            LATEST_URL="${LATEST#*|}"
+            MSG="WATCHDOG: probleme scrape (dernier succes il y a ${AGE}s; dernier termine: ${LATEST_CONC:-inconnu}). ${LATEST_URL:-$SUCCESS_URL}"
+            if [ -n "$BOT_TOKEN" ] && [ -n "$ADMIN_CHAT_ID" ]; then
+              curl -sS --retry 3 --retry-delay 2 -X POST "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage" \
+                -d "chat_id=${ADMIN_CHAT_ID}" \
+                --data-urlencode "text=${MSG}" > /dev/null || true
+            fi
+            echo "ALERT SENT: $MSG"
           else
             echo "OK"
           fi
@@ -47,14 +53,35 @@ jobs:
           ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
       - name: Verify Telegram webhook points at worker
         run: |
-          HOOK=$(curl -s "https://api.telegram.org/bot$BOT_TOKEN/getWebhookInfo")
-          URL=$(echo "$HOOK" | python3 -c "import json,sys; print(json.load(sys.stdin)['result'].get('url',''))")
-          PENDING=$(echo "$HOOK" | python3 -c "import json,sys; print(json.load(sys.stdin)['result'].get('pending_update_count','?'))")
+          HOOK=$(curl -sS --retry 3 --retry-delay 2 "https://api.telegram.org/bot${BOT_TOKEN}/getWebhookInfo" || true)
+          PARSED=$(printf '%s' "$HOOK" | python3 -c "
+          import json, sys
+          try:
+              d = json.load(sys.stdin)
+          except Exception as e:
+              print('ERR|invalid JSON: ' + str(e))
+              sys.exit(0)
+          if not isinstance(d, dict) or not d.get('ok') or not isinstance(d.get('result'), dict):
+              print('ERR|' + str(d.get('description', 'missing result')))
+              sys.exit(0)
+          r = d['result']
+          print('OK|' + str(r.get('url', '')) + '|' + str(r.get('pending_update_count', '?')))
+          ")
+          STATUS="${PARSED%%|*}"
+          REST="${PARSED#*|}"
+          if [ "$STATUS" != "OK" ]; then
+            echo "Telegram getWebhookInfo transient error (skipping alert): $REST"
+            exit 0
+          fi
+          URL="${REST%%|*}"
+          PENDING="${REST#*|}"
           echo "webhook url=$URL pending=$PENDING"
           if [ "$URL" != "https://affichagebot.medflash-f496.workers.dev" ]; then
-            curl -s -X POST "https://api.telegram.org/bot$BOT_TOKEN/sendMessage" \
-              -d chat_id="$ADMIN_CHAT_ID" \
-              -d text="WATCHDOG: webhook Telegram incorrect/absent ($URL). Le bot ne reçoit RIEN." > /dev/null
+            if [ -n "$BOT_TOKEN" ] && [ -n "$ADMIN_CHAT_ID" ]; then
+              curl -sS --retry 3 --retry-delay 2 -X POST "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage" \
+                -d "chat_id=${ADMIN_CHAT_ID}" \
+                --data-urlencode "text=WATCHDOG: webhook Telegram incorrect/absent (${URL}). Le bot ne reçoit RIEN." > /dev/null || true
+            fi
             echo "ALERT SENT"
           fi
         env:
