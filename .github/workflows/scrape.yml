@@ -2,7 +2,7 @@ name: scrape
 
 # SLOW loop (every 5 min): pulls the faculty site into cache.json in the
 # repo. Commits only when the data actually changed (with push retries,
-# since answer runs commit state concurrently).
+# since other workflows commit concurrently).
 on:
   schedule:
     - cron: "*/5 * * * *"
@@ -19,12 +19,25 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
           cache: "pip"
-      - run: pip install requests beautifulsoup4
+      - name: Install dependencies
+        run: |
+          for attempt in 1 2 3; do
+            if python -m pip install --retries 5 --timeout 30 requests beautifulsoup4; then
+              exit 0
+            fi
+            echo "pip install failed (attempt $attempt); retrying without cache"
+            sleep 3
+            if python -m pip install --no-cache-dir --retries 5 --timeout 30 requests beautifulsoup4; then
+              exit 0
+            fi
+            sleep 3
+          done
+          exit 1
       - name: Scrape site into cache
         run: python scrape.py
         env:
@@ -49,7 +62,7 @@ jobs:
               exit 0
             fi
             echo "push rejected (attempt $attempt); refreshing from origin and re-scraping"
-            git fetch origin main
+            git fetch origin main || { sleep 3; git fetch origin main; }
             git reset --hard origin/main
             python scrape.py
             git add cache.json history.json
@@ -63,7 +76,15 @@ jobs:
           exit 1
       - name: Alert admin on failure
         if: failure()
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          curl -s -X POST "https://api.telegram.org/bot${{ secrets.BOT_TOKEN }}/sendMessage" \
-            -d chat_id=${{ secrets.ADMIN_CHAT_ID }} \
-            -d text="ALERTE: scrape a ECHOUE. Voir l'onglet Actions." > /dev/null
+          if [ -z "$BOT_TOKEN" ] || [ -z "$ADMIN_CHAT_ID" ]; then
+            echo "missing BOT_TOKEN or ADMIN_CHAT_ID secret"
+            exit 0
+          fi
+          curl -sS --retry 3 --retry-delay 2 -X POST "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage" \
+            -d "chat_id=${ADMIN_CHAT_ID}" \
+            --data-urlencode "text=ALERTE: scrape a ECHOUE. Voir: ${RUN_URL}" > /dev/null || true
