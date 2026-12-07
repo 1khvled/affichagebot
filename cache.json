@@ -367,6 +367,12 @@
   },
   {
    "kind": "Salles",
+   "text": "Répartition des étudiants G03 et G04 DU 13.11.2026 AU 13.02.2026 ( UMC)",
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/repartition_des_etudiants_g03_et_g04_du_13.11.2026_au_13.02.2026_umc.pdf?m=1796639680",
+   "year": "6ème Année"
+  },
+  {
+   "kind": "Salles",
    "text": "Répartition des étudiants G05et G06 DU 22.11.2026 au 12.12.2026 ( Maladies systémiques)",
    "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/repartition_des_etudiants_g05et_g06_du_22.11.2026_au_12.12.2026_maladies_systemiques.pdf?m=1796639009",
    "year": "6ème Année"
@@ -408,5 +414,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-07T10:24:17Z"
+ "scraped_at": "2026-12-07T10:35:14Z"
 }
