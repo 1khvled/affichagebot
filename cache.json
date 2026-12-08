@@ -349,6 +349,12 @@
   },
   {
    "kind": "Salles",
+   "text": "* Répartition des étudiants  du 12.12.2026 ( Digestif )",
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/repartition_des_etudiants_du_12.12.2026_digestif_.pdf?m=1796725838",
+   "year": "2ème Année"
+  },
+  {
+   "kind": "Salles",
    "text": "* Répartition troisième année médecine T-UEI1 ( LISTE1)",
    "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/liste1_5.pdf?m=1796551842",
    "year": "3ème Année"
@@ -414,5 +420,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-07T10:35:14Z"
+ "scraped_at": "2026-12-08T10:31:16Z"
 }
