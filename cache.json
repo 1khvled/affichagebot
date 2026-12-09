@@ -301,7 +301,7 @@
   },
   {
    "kind": "Alphabétique",
-   "text": "Lste par ordre alphabétique",
+   "text": "Liste par ordre alphabétique",
    "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/liste_cinquieme_annee_par_ordre_alphabetique.pdf?m=1789984786",
    "year": "5ème Année"
   },
@@ -309,6 +309,18 @@
    "kind": "Mérite",
    "text": "Liste par ordre de mérite",
    "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/img20260921_11541088.pdf?m=1789984799",
+   "year": "5ème Année"
+  },
+  {
+   "kind": "Stages",
+   "text": "Terrain de stage  G01 et G02 ( pédiatrie )",
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/terrain_de_stage_par_ordre_de_merite_g01_et_g02_pediatrie_.pdf?m=1796813130",
+   "year": "5ème Année"
+  },
+  {
+   "kind": "Stages",
+   "text": "* Terrain de stage G03 et  G04     ( Orthopédie)",
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/terrain_de_stage_par_ordre_de_merite_orthopedie_.pdf?m=1796813145",
    "year": "5ème Année"
   },
   {
@@ -420,5 +432,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-08T10:31:16Z"
+ "scraped_at": "2026-12-09T10:46:17Z"
 }
