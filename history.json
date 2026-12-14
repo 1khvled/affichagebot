@@ -223,6 +223,22 @@
    "year": "6ème Année",
    "module": "Santé au travail et environnement",
    "first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/gastro_g05_et_g06_0.pdf?m=1797259412",
+   "text": "Notes G05 et G06",
+   "kind": "Notes",
+   "year": "4ème Année",
+   "module": "Unité Gastro-Hépato - enterologie",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_gastro_g05_et_g06_0.pdf?m=1797259423",
+   "text": "CT G05 et G06",
+   "kind": "CT",
+   "year": "4ème Année",
+   "module": "Unité Gastro-Hépato - enterologie",
+   "first_seen": "2026-12-14"
   }
  ]
 }

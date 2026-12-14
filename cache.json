@@ -66,7 +66,18 @@
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_pneumologie_0.pdf?m=1783605138"
     }
    ],
-   "Unité Gastro-Hépato - enterologie": [],
+   "Unité Gastro-Hépato - enterologie": [
+    {
+     "kind": "Notes",
+     "text": "Notes G05 et G06",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/gastro_g05_et_g06_0.pdf?m=1797259412"
+    },
+    {
+     "kind": "CT",
+     "text": "CT G05 et G06",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_gastro_g05_et_g06_0.pdf?m=1797259423"
+    }
+   ],
    "Unité: Hémato-oncologie": [
     {
      "kind": "Notes",
@@ -432,5 +443,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-12T19:56:28Z"
+ "scraped_at": "2026-12-14T14:44:13Z"
 }
