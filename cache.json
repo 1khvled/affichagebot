@@ -44,6 +44,11 @@
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_theorique_med-inf.pdf?m=1797411087"
     },
     {
+     "kind": "Notes",
+     "text": "Notes Médecine- Informatique  ( Pratique )",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_pratique_med-inf.pdf?m=1797412009"
+    },
+    {
      "kind": "CT",
      "text": "CT ( Théorie)",
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_theorique_digestif_deuxieme_annee.pdf?m=1797411222"
@@ -469,5 +474,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-16T08:54:14Z"
+ "scraped_at": "2026-12-16T09:07:18Z"
 }
