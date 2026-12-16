@@ -287,6 +287,38 @@
    "year": "2ème Année",
    "module": "UEI: Appareil digestif",
    "first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/notes_endocrinologie_g05_et_g06.pdf?m=1797417631",
+   "text": "Notes G05 et G06",
+   "kind": "Notes",
+   "year": "5ème Année",
+   "module": "Unité: Maladies métaboliques et endocrinologie",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_dendocrinologie_g05_et_g06.pdf?m=1797417646",
+   "text": "CT G05 et G06",
+   "kind": "CT",
+   "year": "5ème Année",
+   "module": "Unité: Maladies métaboliques et endocrinologie",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/notes_uro-nephrologie_g01_et_g02.pdf?m=1797417663",
+   "text": "Notes G01 et G02",
+   "kind": "Notes",
+   "year": "5ème Année",
+   "module": "Unité  Uro- Néphrologie",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_uro-nephrologie_g01_g02.pdf?m=1797417717",
+   "text": "Ct G01 et G02",
+   "kind": "CT",
+   "year": "5ème Année",
+   "module": "Unité  Uro- Néphrologie",
+   "first_seen": "2026-12-16"
   }
  ]
 }

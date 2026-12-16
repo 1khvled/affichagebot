@@ -159,7 +159,18 @@
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_appareillocomoteur_g05_et_g06_0.pdf?m=1795353346"
     }
    ],
-   "Unité: Maladies métaboliques et endocrinologie": [],
+   "Unité: Maladies métaboliques et endocrinologie": [
+    {
+     "kind": "Notes",
+     "text": "Notes G05 et G06",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/notes_endocrinologie_g05_et_g06.pdf?m=1797417631"
+    },
+    {
+     "kind": "CT",
+     "text": "CT G05 et G06",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_dendocrinologie_g05_et_g06.pdf?m=1797417646"
+    }
+   ],
    "Unité: Pédiatrie": [
     {
      "kind": "Notes",
@@ -172,7 +183,19 @@
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_pediatrie_g01_et_g02.pdf?m=1794926305"
     }
    ],
-   "Unité: Santé Mentale": []
+   "Unité: Santé Mentale": [],
+   "Unité  Uro- Néphrologie": [
+    {
+     "kind": "Notes",
+     "text": "Notes G01 et G02",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/notes_uro-nephrologie_g01_et_g02.pdf?m=1797417663"
+    },
+    {
+     "kind": "CT",
+     "text": "Ct G01 et G02",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_uro-nephrologie_g01_g02.pdf?m=1797417717"
+    }
+   ]
   },
   "6ème Année": {
    "Dermatologie": [
@@ -474,5 +497,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-16T09:07:18Z"
+ "scraped_at": "2026-12-16T10:42:21Z"
 }
