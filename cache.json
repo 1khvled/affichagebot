@@ -27,7 +27,23 @@
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_cardio_respiratoire_2eme.pdf?m=1794301085"
     }
    ],
-   "UEI: Appareil digestif": [],
+   "UEI: Appareil digestif": [
+    {
+     "kind": "Notes",
+     "text": "Notes Médecine (Théorie )",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_theorique_medecine.pdf?m=1797411044"
+    },
+    {
+     "kind": "Notes",
+     "text": "Notes Médecine( Pratique )",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_pratique_med.pdf?m=1797411061"
+    },
+    {
+     "kind": "Notes",
+     "text": "Notes Médecine-Informatique   ( Théorie )",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_theorique_med-inf.pdf?m=1797411087"
+    }
+   ],
    "UEI: Appareil endocrinien et de la reproduction": [],
    "UEI: Appareil nerveux et organes des sens": [],
    "UEI: Appareil urinaire": [],
@@ -443,5 +459,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-14T14:44:13Z"
+ "scraped_at": "2026-12-16T08:53:27Z"
 }

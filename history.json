@@ -239,6 +239,30 @@
    "year": "4ème Année",
    "module": "Unité Gastro-Hépato - enterologie",
    "first_seen": "2026-12-14"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_theorique_medecine.pdf?m=1797411044",
+   "text": "Notes Médecine (Théorie )",
+   "kind": "Notes",
+   "year": "2ème Année",
+   "module": "UEI: Appareil digestif",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_pratique_med.pdf?m=1797411061",
+   "text": "Notes Médecine( Pratique )",
+   "kind": "Notes",
+   "year": "2ème Année",
+   "module": "UEI: Appareil digestif",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_theorique_med-inf.pdf?m=1797411087",
+   "text": "Notes Médecine-Informatique   ( Théorie )",
+   "kind": "Notes",
+   "year": "2ème Année",
+   "module": "UEI: Appareil digestif",
+   "first_seen": "2026-12-16"
   }
  ]
 }
