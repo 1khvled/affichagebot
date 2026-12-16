@@ -42,6 +42,16 @@
      "kind": "Notes",
      "text": "Notes Médecine-Informatique   ( Théorie )",
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_theorique_med-inf.pdf?m=1797411087"
+    },
+    {
+     "kind": "CT",
+     "text": "CT ( Théorie)",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_theorique_digestif_deuxieme_annee.pdf?m=1797411222"
+    },
+    {
+     "kind": "CT",
+     "text": "CT  ( Pratique)",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_pratique_digestif_deuxieme_annee_medecine.pdf?m=1797411234"
     }
    ],
    "UEI: Appareil endocrinien et de la reproduction": [],
@@ -459,5 +469,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-16T08:53:27Z"
+ "scraped_at": "2026-12-16T08:54:14Z"
 }

@@ -263,6 +263,22 @@
    "year": "2ème Année",
    "module": "UEI: Appareil digestif",
    "first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_theorique_digestif_deuxieme_annee.pdf?m=1797411222",
+   "text": "CT ( Théorie)",
+   "kind": "CT",
+   "year": "2ème Année",
+   "module": "UEI: Appareil digestif",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_pratique_digestif_deuxieme_annee_medecine.pdf?m=1797411234",
+   "text": "CT  ( Pratique)",
+   "kind": "CT",
+   "year": "2ème Année",
+   "module": "UEI: Appareil digestif",
+   "first_seen": "2026-12-16"
   }
  ]
 }
