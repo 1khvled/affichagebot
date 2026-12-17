@@ -186,17 +186,17 @@
    "Unité: Santé Mentale": [
     {
      "kind": "Notes",
-     "text": "Notes G01  et G02",
+     "text": "Notes G03  et G04",
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/notes_sante_mentale_g03_et_g04_0.pdf?m=1797498799"
     },
     {
      "kind": "CT",
-     "text": "CT  G01 et G02 ( Théorie )",
+     "text": "CT  G03 et G04 ( Théorie )",
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_sante_mentale_g03_et_g04_theorie.pdf?m=1797498816"
     },
     {
      "kind": "CT",
-     "text": "CT  G01 et G02 ( Pratique )",
+     "text": "CT  G03 et G04 ( Pratique )",
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_sante_mentale_g03_et_g04_pratique_.pdf?m=1797498830"
     }
    ],
@@ -524,5 +524,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-17T09:14:12Z"
+ "scraped_at": "2026-12-17T09:15:18Z"
 }
