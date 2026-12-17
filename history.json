@@ -319,6 +319,22 @@
    "year": "5ème Année",
    "module": "Unité  Uro- Néphrologie",
    "first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/epidemiologie_g01_et_g02.pdf?m=1797498666",
+   "text": "Notes G01 et G02",
+   "kind": "Notes",
+   "year": "6ème Année",
+   "module": "Epidémiologie",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_epidemiologie_g01_et_g02.pdf?m=1797498678",
+   "text": "CT G01 et G02",
+   "kind": "CT",
+   "year": "6ème Année",
+   "module": "Epidémiologie",
+   "first_seen": "2026-12-17"
   }
  ]
 }

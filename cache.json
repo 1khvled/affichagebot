@@ -210,7 +210,18 @@
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_dermato_g05-g06_0.pdf?m=1796033491"
     }
    ],
-   "Epidémiologie": [],
+   "Epidémiologie": [
+    {
+     "kind": "Notes",
+     "text": "Notes G01 et G02",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/epidemiologie_g01_et_g02.pdf?m=1797498666"
+    },
+    {
+     "kind": "CT",
+     "text": "CT G01 et G02",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_epidemiologie_g01_et_g02.pdf?m=1797498678"
+    }
+   ],
    "Maladies Systémiques": [],
    "Médecine légale": [
     {
@@ -497,5 +508,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-16T17:19:31Z"
+ "scraped_at": "2026-12-17T09:12:27Z"
 }
