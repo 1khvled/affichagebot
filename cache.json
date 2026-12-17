@@ -31,7 +31,7 @@
     {
      "kind": "Notes",
      "text": "Notes Médecine (Théorie )",
-     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_theorique_medecine.pdf?m=1797411044"
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_medecine_theorie_rectifie.pdf?m=1797502652"
     },
     {
      "kind": "Notes",
@@ -41,7 +41,7 @@
     {
      "kind": "Notes",
      "text": "Notes Médecine-Informatique   ( Théorie )",
-     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_theorique_med-inf.pdf?m=1797411087"
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/digestif_med-inf_theorie_rectifie.pdf?m=1797502671"
     },
     {
      "kind": "Notes",
@@ -524,5 +524,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-17T10:05:16Z"
+ "scraped_at": "2026-12-17T10:18:17Z"
 }
