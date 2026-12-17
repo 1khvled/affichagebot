@@ -183,7 +183,23 @@
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_pediatrie_g01_et_g02.pdf?m=1794926305"
     }
    ],
-   "Unité: Santé Mentale": [],
+   "Unité: Santé Mentale": [
+    {
+     "kind": "Notes",
+     "text": "Notes G01  et G02",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/notes_sante_mentale_g03_et_g04_0.pdf?m=1797498799"
+    },
+    {
+     "kind": "CT",
+     "text": "CT  G01 et G02 ( Théorie )",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_sante_mentale_g03_et_g04_theorie.pdf?m=1797498816"
+    },
+    {
+     "kind": "CT",
+     "text": "CT  G01 et G02 ( Pratique )",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_sante_mentale_g03_et_g04_pratique_.pdf?m=1797498830"
+    }
+   ],
    "Unité  Uro- Néphrologie": [
     {
      "kind": "Notes",
@@ -508,5 +524,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-17T09:12:27Z"
+ "scraped_at": "2026-12-17T09:14:12Z"
 }

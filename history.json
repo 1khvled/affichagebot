@@ -335,6 +335,30 @@
    "year": "6ème Année",
    "module": "Epidémiologie",
    "first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/notes_sante_mentale_g03_et_g04_0.pdf?m=1797498799",
+   "text": "Notes G01  et G02",
+   "kind": "Notes",
+   "year": "5ème Année",
+   "module": "Unité: Santé Mentale",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_sante_mentale_g03_et_g04_theorie.pdf?m=1797498816",
+   "text": "CT  G01 et G02 ( Théorie )",
+   "kind": "CT",
+   "year": "5ème Année",
+   "module": "Unité: Santé Mentale",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_sante_mentale_g03_et_g04_pratique_.pdf?m=1797498830",
+   "text": "CT  G01 et G02 ( Pratique )",
+   "kind": "CT",
+   "year": "5ème Année",
+   "module": "Unité: Santé Mentale",
+   "first_seen": "2026-12-17"
   }
  ]
 }
