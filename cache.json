@@ -89,8 +89,29 @@
      "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_g01_et_g02_3.pdf?m=1793889962"
     }
    ],
-   "Neurologie": [],
+   "Neurologie": [
+    {
+     "kind": "Notes",
+     "text": "Notes  G03 et G04",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/neurologie_g03_et_g04.pdf?m=1797516755"
+    },
+    {
+     "kind": "CT",
+     "text": "CT G03 et G04",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_neurologie_g03_rt_g04.pdf?m=1797516777"
+    }
+   ],
    "Pneumologie": [
+    {
+     "kind": "Notes",
+     "text": "Notes G01 et G02",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/pneumologie_g01_et_g02_0.pdf?m=1797516831"
+    },
+    {
+     "kind": "CT",
+     "text": "CT G01 G02",
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_pneumologie_g01_et_g02_1.pdf?m=1797516853"
+    },
     {
      "kind": "CT",
      "text": "ct_pneumologie_0.pdf",
@@ -101,12 +122,12 @@
     {
      "kind": "Notes",
      "text": "Notes G05 et G06",
-     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/gastro_g05_et_g06_0.pdf?m=1797259412"
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/gastro_g05_et_g06_1.pdf?m=1797516884"
     },
     {
      "kind": "CT",
      "text": "CT G05 et G06",
-     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_gastro_g05_et_g06_0.pdf?m=1797259423"
+     "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_gastro_g05_et_g06_1.pdf?m=1797516924"
     }
    ],
    "Unité: Hémato-oncologie": [
@@ -524,5 +545,5 @@
    "year": "6ème Année"
   }
  ],
- "scraped_at": "2026-12-17T10:18:17Z"
+ "scraped_at": "2026-12-17T14:16:24Z"
 }

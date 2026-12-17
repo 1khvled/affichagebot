@@ -383,6 +383,54 @@
    "year": "2ème Année",
    "module": "UEI: Appareil digestif",
    "first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/pneumologie_g01_et_g02_0.pdf?m=1797516831",
+   "text": "Notes G01 et G02",
+   "kind": "Notes",
+   "year": "4ème Année",
+   "module": "Pneumologie",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_pneumologie_g01_et_g02_1.pdf?m=1797516853",
+   "text": "CT G01 G02",
+   "kind": "CT",
+   "year": "4ème Année",
+   "module": "Pneumologie",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/neurologie_g03_et_g04.pdf?m=1797516755",
+   "text": "Notes  G03 et G04",
+   "kind": "Notes",
+   "year": "4ème Année",
+   "module": "Neurologie",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_neurologie_g03_rt_g04.pdf?m=1797516777",
+   "text": "CT G03 et G04",
+   "kind": "CT",
+   "year": "4ème Année",
+   "module": "Neurologie",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/gastro_g05_et_g06_1.pdf?m=1797516884",
+   "text": "Notes G05 et G06",
+   "kind": "Notes",
+   "year": "4ème Année",
+   "module": "Unité Gastro-Hépato - enterologie",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://medecine.univ-batna2.dz/sites/default/files/medecine/files/ct_gastro_g05_et_g06_1.pdf?m=1797516924",
+   "text": "CT G05 et G06",
+   "kind": "CT",
+   "year": "4ème Année",
+   "module": "Unité Gastro-Hépato - enterologie",
+   "first_seen": "2026-12-17"
   }
  ]
 }
